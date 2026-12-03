@@ -1,0 +1,7 @@
+{
+  "name": "mass-mark-lab",
+  "version": "2.4.0",
+  "type": "module",
+  "license": "MIT",
+  "private": true
+}
